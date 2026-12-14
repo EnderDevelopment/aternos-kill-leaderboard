@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "killboard",
+  "version": "1.0.0",
+  "name": "Kill Leaderboard",
+  "description": "Adds /leaderboard to show the top killer leaderboard in chat, based on the vanilla playerKillCount scoreboard.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.killboard.KillboardMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
